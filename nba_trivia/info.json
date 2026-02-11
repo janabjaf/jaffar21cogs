@@ -1,0 +1,9 @@
+{
+  "author": ["jaffar21"],
+  "name": "NBATrivia",
+  "short": "NBA picture trivia (teams and players).",
+  "description": "NBA trivia using images only. Includes team logo and player headshot questions with a 15-second timer; advances immediately on correct answers.",
+  "install_msg": "Thanks for installing NBATrivia. Commands: [p]nbateams, [p]nbaplayers. Use [p]nbaupdate to refresh the dataset from the remote source.",
+  "tags": ["nba", "trivia", "game", "sports"],
+  "min_bot_version": "3.5.0"
+}
